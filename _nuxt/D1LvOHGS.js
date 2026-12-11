@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Bt as e,Lt as t,Ut as n,dn as r,sn as i}from"#entry";import{n as a,r as o,t as s}from"./CCetOHQ7.js";var c={},l={class:`page-shell`},u={class:`container`};function d(o,c){return i(),e(`div`,l,[n(a),t(`main`,null,[t(`div`,u,[r(o.$slots,`default`)])]),n(s)])}var f=o(c,[[`render`,d]]);export{f as default};

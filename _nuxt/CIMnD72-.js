@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Bt as e,Gt as t,Pn as n,Rt as r,Sn as i,bt as a,sn as o,zt as s}from"#entry";import{t as c}from"./WSHjVrPx.js";import{n as l,r as u,t as d}from"./C_wwWtDk.js";var f={key:1,id:`markdown-content`,class:`markdown-body`},p=t({__name:`about`,async setup(t){let p,m,{public:{underConstruction:h}}=a(),{data:g}=([p,m]=i(()=>c(`about-page`,()=>u(`content`).path(`/about`).first())),p=await p,m(),p);return(t,i)=>n(h)?(o(),r(l,{key:0})):(o(),e(`div`,f,[n(g)?(o(),r(d,{key:0,value:n(g),prose:!1},null,8,[`value`])):s(``,!0)]))}});export{p as default};
