@@ -1,1 +1,0 @@
-import{It as e,L as t,On as n}from"#entry";function r(r){let i=t({dir:n(`ltr`)});return e(()=>r?.value||i.dir?.value||`ltr`)}export{r as t};

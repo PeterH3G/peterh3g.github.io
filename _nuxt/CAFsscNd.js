@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Ur as e,gr as t,t as n,xr as r,yr as i,zr as a}from"#entry";import{n as o,t as s}from"./Dl5TsaPy.js";var c={},l={class:`page-shell`},u={class:`container`};function d(n,c){return a(),i(`div`,l,[r(o),t(`main`,null,[t(`div`,u,[e(n.$slots,`default`)])]),r(s)])}var f=n(c,[[`render`,d]]);export{f as default};

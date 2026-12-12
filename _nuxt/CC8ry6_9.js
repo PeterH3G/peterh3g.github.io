@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{$n as e,Cr as t,_r as n,ei as r,fi as i,vr as a,yr as o,zr as s}from"#entry";import{n as c,r as l,t as u}from"./CR-OM_zj.js";var d={key:1,id:`markdown-content`,class:`markdown-body`},f=t({__name:`about`,async setup(t){let f,p,{public:{underConstruction:m}}=e(),{data:h}=([f,p]=r(()=>l(`/about`,`about-page`)),f=await f,p(),f);return(e,t)=>i(m)?(s(),n(c,{key:0})):(s(),o(`div`,d,[i(h)?(s(),n(u,{key:0,value:i(h),prose:!1},null,8,[`value`])):a(``,!0)]))}});export{f as default};
