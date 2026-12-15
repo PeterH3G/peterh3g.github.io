@@ -1,5 +1,5 @@
 <p align="center">
-  <img alt="peterh3g.github.io — Always Be Coding" src="https://raw.githubusercontent.com/PeterH3G/peterh3g/main/banners/peterh3g.github.io.svg" />
+  <img alt="peterh3g.github.io — Always Be Coding" src="./README.svg" />
 </p>
 
 # peterh3g.github.io
