@@ -1,0 +1,12 @@
+//# allFunctionsCalledOnLoad
+import{At as e,Xt as t,ot as n,pt as r,yt as i}from"#entry";import{n as a,r as o,t as s}from"./DbMfasL-.js";var c={frontmatter:{title:`Home`,description:`Peter — developer from Zwolle, The Netherlands. Always Be Coding.`},html:`<img src="/readme-card.svg" alt="PeterH3G — Always Be Coding" style="max-width:100%;height:auto;border-radius:8px;" /><p>Hi, I&#39;m Peter — a developer from Zwolle, The Netherlands. <em>Always Be Coding</em> isn&#39;t a slogan I picked; it&#39;s just an honest description of how my days go.</p>
+<h2>What I do</h2>
+<p>I look after the website of my agency, <a href="https://arsludendimedia.nl">arsludendimedia.nl</a>, and in the hours that are truly mine I build things because building them is the fun part: small web apps, tools that save me a click or two, and whatever new experiment the home lab has room for.</p>
+<p>Python and JavaScript (Vue / Nuxt) are my daily drivers, Rust is for when I want to get close to the metal, and plain HTML/CSS keeps me honest about how little a webpage sometimes needs.</p>
+<h2>What I&#39;m into</h2>
+<p>Two obsessions take up most of that spare time.</p>
+<p>The first is <strong>self-hosting</strong> — if it can run on hardware I own, it does. One Linux machine, one GPU, and a growing collection of services that answer to me and nobody else.</p>
+<p>The second is <strong>local AI</strong> — I run a pair of AI agents, Hermes and Strata, entirely offline on a single graphics card. They write code and keep the house in order, but nothing happens without my explicit okay, and every decision gets written down where I can read it back. <a href="/about">The full story of that workshop lives here.</a></p>
+<h2>How I work</h2>
+<p>Between all of it I take notes — Obsidian, always — because a project you don&#39;t write down didn&#39;t happen. The same instinct keeps my work in private repositories: this site and my <a href="https://github.com/PeterH3G">GitHub profile</a> are the public face; the workshop stays behind the door.</p>
+`},l=i({__name:`index`,setup(i){let{public:{underConstruction:l}}=n();return o(`/`,c.frontmatter),(n,i)=>t(l)?(e(),r(a,{key:0})):(e(),r(s,{key:1,id:`markdown-content`,html:t(c).html},null,8,[`html`]))}});export{l as default};

@@ -9,12 +9,12 @@ My GitHub Pages site — the build output of `my-pages` (Nuxt 4).
 ## 📖 About
 
 This repo is the **output**: the deployed GitHub Pages build of my
-personal site, whose source (`my-pages/`, Nuxt 4 + Nuxt Content) lives in
-the [MyGitHub](https://github.com/PeterH3G/MyGitHub) monorepo. Site text
-is Markdown in `my-pages/content/`, rendered at build time — no runtime
-data layer. This folder is the source of truth on disk; the remote repo
-is a push target. This README and `LICENSE` are repo-page metadata,
-maintained in MyGitHub and kept across deploys.
+personal site, whose source (`my-pages/`, Nuxt 4) lives in the
+[MyGitHub](https://github.com/PeterH3G/MyGitHub) monorepo. Site text is
+Markdown in `my-pages/content/`, compiled to HTML at build time — no
+runtime data layer. This folder is the source of truth on disk; the
+remote repo is a push target. This README and `LICENSE` are repo-page
+metadata, maintained in MyGitHub and kept across deploys.
 
 ## 🚀 Usage
 

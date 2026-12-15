@@ -1,2 +1,6 @@
-User-Agent: *
-Disallow:
+# START nuxt-robots (indexable)
+User-agent: *
+Disallow: 
+
+Sitemap: https://peterh3g.github.io/sitemap.xml
+# END nuxt-robots
