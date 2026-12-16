@@ -1,5 +1,5 @@
 //# allFunctionsCalledOnLoad
-import{At as e,Xt as t,ot as n,pt as r,yt as i}from"#entry";import{n as a,r as o,t as s}from"./DbMfasL-.js";var c={frontmatter:{title:`About`,description:`Who I am, what I build, and the local-AI workshop behind it all.`},html:`<h1>About</h1>
+import{C as e,E as t,P as n,f as r,v as i}from"#entry";import{n as a,r as o,t as s}from"./7boWcdlJ.js";var c={frontmatter:{title:`About`,description:`Who I am, what I build, and the local-AI workshop behind it all.`},html:`<h1>About</h1>
 <p>I&#39;m Peter, a developer from Zwolle, The Netherlands. My GitHub account dates back to 2010; most of what I build these days runs on hardware I own, in rooms I can close the door on.</p>
 <h2>The short version</h2>
 <ul>
@@ -22,4 +22,4 @@ import{At as e,Xt as t,ot as n,pt as r,yt as i}from"#entry";import{n as a,r as o
 <p>Most of the workshop lives in private repositories — a personal workshop, not a product. But the ideas travel.</p>
 <hr>
 <p><a href="/">← Home</a> · <a href="https://github.com/PeterH3G">GitHub profile</a></p>
-`},l=i({__name:`about`,setup(i){let{public:{underConstruction:l}}=n();return o(`/about`,c.frontmatter),(n,i)=>t(l)?(e(),r(a,{key:0})):(e(),r(s,{key:1,id:`markdown-content`,html:t(c).html},null,8,[`html`]))}});export{l as default};
+`},l=e({__name:`about`,setup(e){let{public:{underConstruction:l}}=r();return o(`/about`,c.frontmatter),(e,r)=>n(l)?(t(),i(a,{key:0})):(t(),i(s,{key:1,id:`markdown-content`,html:n(c).html},null,8,[`html`]))}});export{l as default};

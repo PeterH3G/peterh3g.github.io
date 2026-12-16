@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{E as e,O as t,S as n,_ as r,b as i,t as a}from"#entry";import{n as o,t as s}from"./2hjH_bBh.js";var c={},l={class:`page-shell`},u={class:`container`};function d(a,c){return e(),i(`div`,l,[n(o),r(`main`,null,[r(`div`,u,[t(a.$slots,`default`)])]),n(s)])}var f=a(c,[[`render`,d]]);export{f as default};
